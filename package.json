@@ -1,0 +1,21 @@
+{
+  "name": "my-nest-snippets",
+  "displayName": "Nest.js Snippets",
+  "description": "Nest.js snippets to easy your code",
+  "version": "1.0.0",
+  "publisher": "Israel Hamdan",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "typescript",
+        "path": "./snippets/nest.json"
+      }
+    ]
+  }
+}
